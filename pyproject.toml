@@ -1,0 +1,24 @@
+[project]
+name = "yek-mcp"
+version = "0.1.0"
+description = "MCP server for portal.yek.gov.tr (Turkish Manuscripts Institution catalog search)"
+requires-python = ">=3.11"
+dependencies = [
+    "fastmcp>=2.0",
+    "pydantic>=2.6",
+    "python-dotenv>=1.0",
+    "httpx>=0.27",
+    "truststore>=0.10.0",
+    "selectolax>=0.3.21",
+    "playwright>=1.44",
+]
+
+[project.scripts]
+yek-mcp = "yek_mcp.server:main"
+
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[tool.hatch.build.targets.wheel]
+packages = ["src/yek_mcp"]

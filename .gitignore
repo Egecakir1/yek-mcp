@@ -1,0 +1,13 @@
+.env
+storage_state.json
+*.py[cod]
+__pycache__/
+.pytest_cache/
+.venv/
+dist/
+build/
+*.egg-info/
+
+# Internal geliştirme notları (public değil)
+docs/superpowers/
+DECISIONS.md
