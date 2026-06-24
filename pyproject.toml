@@ -2,6 +2,8 @@
 name = "yek-mcp"
 version = "0.1.0"
 description = "MCP server for portal.yek.gov.tr (Turkish Manuscripts Institution catalog search)"
+license = "MIT"
+license-files = ["LICENSE"]
 requires-python = ">=3.11"
 dependencies = [
     "fastmcp>=2.0",
